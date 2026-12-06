@@ -1,0 +1,30 @@
+:root{--paper:#f2eee3;--panel:#faf7ee;--shade:#e4ddc9;--ink:#1c2b38;--ink-soft:#3d5366;--dim:#6b7686;--data:#3a6ea5;--hot:#c96f2a;
+--text:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;--serif:"Lora",Georgia,serif}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:17px/1.6 var(--text)}
+.wrap{max-width:1280px;margin:0 auto;padding:40px 20px 64px}
+a{color:var(--data)}
+header{margin-bottom:32px}
+.eyebrow{font:500 13px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin:0 0 10px}
+.eyebrow a{color:inherit;text-decoration:none}
+.eyebrow a:hover{text-decoration:underline}
+h1{font:500 clamp(30px,5vw,48px)/1.15 var(--serif);margin:0 0 14px}
+.lead{color:var(--ink-soft);margin:0}
+ol.parts{list-style:none;margin:0;padding:0;border-top:1px solid var(--shade)}
+ol.parts li{border-bottom:1px solid var(--shade)}
+ol.parts a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 4px;color:var(--ink);text-decoration:none;font:500 clamp(19px,2.6vw,24px)/1.3 var(--serif)}
+ol.parts a:hover{color:var(--data)}
+ol.parts .n{font:400 13px var(--mono);color:var(--dim);white-space:nowrap}
+.slides{display:flex;flex-direction:column;gap:28px;margin:0;padding:0;list-style:none}
+.slides img{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--panel);border:1px solid var(--shade);border-radius:6px;box-shadow:0 1px 3px rgba(28,43,56,.08)}
+nav.pn{display:flex;justify-content:space-between;gap:16px;margin:40px 0 0;padding-top:20px;border-top:1px solid var(--shade);font-size:15px}
+nav.pn a{text-decoration:none;max-width:48%}
+nav.pn .lbl{display:block;font:400 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+nav.pn .nx{text-align:right;margin-left:auto}
+footer{margin-top:48px;font-size:14px;color:var(--dim)}
+footer a{color:var(--ink-soft)}
+.credits h2{font:500 22px var(--serif);margin:32px 0 8px}
+.credits ul{padding-left:20px;margin:0}
+.credits li{margin:4px 0;overflow-wrap:anywhere}
+.credits p{margin:6px 0}
